@@ -22,4 +22,6 @@ dependencies = [
     "pydantic[email]>=2.13.4",
     "alembic>=1.18.5",
     "pytest>=9.1.1",
+    "aiosqlite>=0.22.1",
+    "pytest-asyncio>=1.4.0",
 ]

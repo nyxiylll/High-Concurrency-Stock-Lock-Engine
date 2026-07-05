@@ -1,6 +1,5 @@
 from fastapi import APIRouter, status, HTTPException, Depends
 from backend.database.init_db import init_db
-from contextlib import asynccontextmanager
 from backend.database.database import get_session
 from sqlalchemy import text
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -90,4 +89,4 @@ async def login(payload :OAuth2PasswordRequestForm = Depends() , session : Async
 
 @user.get("/about")
 async def about(user = Depends(get_current_user)):
-    return {"message":user}
+    return {"message":user["balance"]}
